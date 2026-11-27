@@ -158,8 +158,8 @@ Barındırma sponsorluğu sağlayan aşağıdaki hizmet sağlayıcılarına teş
 <td>Bu projeye sponsor olduğu için FlyMux'a özel teşekkürler! FlyMux, Claude Code ve Codex için resmi ve yüksek kararlılığa sahip relay hizmetleri sunmaya odaklanır; geliştiriciler için sorunsuz ve verimli bir entegrasyon deneyimi oluşturur. TinyRDM kullanıcılarına özel olarak, <a href="https://flymux.com/register?promo=TINYRDM">bu bağlantı</a> üzerinden kayıt olduğunuzda hesabınıza otomatik olarak $5 bonus kredi tanımlanır.</td>
 </tr>
 <tr>
-<td width="200"><a href="https://www.notidc.com/"><img src="docs/images/notidc_logo.png" alt="NotiDC"></a></td>
-<td>Bu projeye sponsor olduğu için NotiDC'a özel teşekkürler! NotIDC, bulut sunucuları, bare metal, CDN ve güvenlik çözümleri dahil yüksek performanslı bulut altyapısı sunar; küresel ağ kapsamı ve güvenilir DDoS korumasıyla geliştiricilerin uygulamalarını verimli şekilde dağıtmasına ve ölçeklemesine yardımcı olur.</td>
+<td width="200"><a href="https://www.suifengy.com/"><img src="docs/images/suifeng_logo.png" alt="SuiFeng Cloud"></a></td>
+<td>Bu projeye sponsor olduğu için SuiFeng Cloud'a özel teşekkürler! SuiFeng Cloud, bulut sunucuları, bare metal ve güvenlik çözümleri dahil yüksek performanslı bulut altyapısı sunar. Küresel ağ kapsamı ve güvenilir DDoS korumasıyla geliştiricilerin uygulamalarını verimli şekilde dağıtmasına ve ölçeklemesine yardımcı olur.</td>
 </tr>
 </table>
 

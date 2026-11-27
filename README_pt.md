@@ -158,8 +158,8 @@ Agradecemos aos seguintes provedores de serviços pelo patrocínio de hospedagem
 <td>Agradecimento especial à FlyMux por patrocinar este projeto! A FlyMux se dedica a fornecer serviços oficiais de retransmissão com alta estabilidade para Claude Code e Codex, focando em criar uma experiência de integração fluida e eficiente para desenvolvedores. Como benefício exclusivo para usuários do TinyRDM, ao se registrar por meio de <a href="https://flymux.com/register?promo=TINYRDM">deste link</a>, você receberá automaticamente um crédito bônus de $5 na sua conta.</td>
 </tr>
 <tr>
-<td width="200"><a href="https://www.notidc.com/"><img src="docs/images/notidc_logo.png" alt="NotiDC"></a></td>
-<td>Agradecimento especial à NotiDC por patrocinar este projeto! A NotIDC oferece infraestrutura em nuvem de alto desempenho, incluindo servidores em nuvem, bare metal, CDN e soluções de segurança, com cobertura global de rede e proteção DDoS confiável, ajudando desenvolvedores a implantar e escalar aplicações com eficiência.</td>
+<td width="200"><a href="https://www.suifengy.com/"><img src="docs/images/suifeng_logo.png" alt="SuiFeng Cloud"></a></td>
+<td>Agradecimento especial à SuiFeng Cloud por patrocinar este projeto! A SuiFeng Cloud oferece infraestrutura em nuvem de alto desempenho, incluindo servidores em nuvem, bare metal e soluções de segurança, com cobertura global de rede e proteção DDoS confiável, ajudando desenvolvedores a implantar e escalar aplicações com eficiência.</td>
 </tr>
 </table>
 

@@ -157,8 +157,8 @@ docker run -d --name tinyrdm \
 <td>感謝 FlyMux 贊助本專案！FlyMux 致力於提供 Claude Code 與 Codex 官方高穩定中轉服務，專注為開發者打造流暢、便捷的 AI 程式開發接入體驗。FlyMux 為 TinyRDM 使用者提供專屬特別福利：透過<a href="https://flymux.com/register?promo=TINYRDM">此連結</a>註冊帳號可直接獲得 $5 充值額度！</td>
 </tr>
 <tr>
-<td width="200"><a href="https://www.notidc.com/"><img src="docs/images/notidc_logo.png" alt="NotiDC"></a></td>
-<td>感謝 NotiDC 贊助本專案！NotiDC 提供高效能雲端伺服器、裸金屬、CDN 及安全防護等基礎設施服務，具備全球網路覆蓋與穩定的抗 DDoS 能力，協助開發者高效部署與擴展應用。</td>
+<td width="200"><a href="https://www.suifengy.com/"><img src="docs/images/suifeng_logo.png" alt="SuiFeng Cloud"></a></td>
+<td>感謝隨風雲贊助本專案！隨風雲提供高效能雲端伺服器、裸金屬及安全防護等基礎設施服務，具備全球網路覆蓋與穩定的抗 DDoS 能力，協助開發者高效部署與擴展應用。</td>
 </tr>
 </table>
 
